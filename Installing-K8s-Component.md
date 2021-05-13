@@ -5,6 +5,7 @@
 - Update the apt package index and install packages needed to use the Kubernetes apt repository:
 
 > `sudo apt-get update`
+>
 > `sudo apt-get install -y apt-transport-https ca-certificates curl`
 
 - Download the Google Cloud public signing key:
@@ -18,8 +19,11 @@
 - Update apt package index, install kubelet, kubeadm and kubectl, and pin their version:
 
 > `sudo apt-get update`
+>
 > `sudo apt-get install -y kubelet kubeadm kubectl`
+>
 > `sudo apt-mark hold kubelet kubeadm kubectl`
+>
 > `sudo systemctl enable kubectl`
 
 
