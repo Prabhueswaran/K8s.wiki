@@ -1,7 +1,7 @@
 # `Installing kubeadm, kubelet and kubectl`
 
 ## `Debian Based Distribution` 
-
+### swapoff -a
 - Update the apt package index and install packages needed to use the Kubernetes apt repository:
 
 > `sudo apt-get update`
