@@ -1,26 +1,9 @@
 # `Creating a cluster with kubeadm`
 
-## `Configuring a cgroup driver`
-
-Configuring the kubelet cgroup driver
-
-> `vim kubeadm-config.yaml`
-
-```
-kind: ClusterConfiguration
-apiVersion: kubeadm.k8s.io/v1beta2
-kubernetesVersion: v1.22.0
----
-kind: KubeletConfiguration
-apiVersion: kubelet.config.k8s.io/v1beta1
-cgroupDriver: systemd
-
-```
-add the above content in kubeadm-config.yaml file and save the file.
 
 ## Initiate Cluster with kubeadm
 
-> `sudo kubeadm init --config kubeadm-config.yaml`
+> `sudo kubeadm init `
 
 if you are facing any error try this command and try again 
 
