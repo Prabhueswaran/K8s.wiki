@@ -40,3 +40,8 @@ SystemdCgroup = true
 
 Replace *SystemdCgroup* as true
 
+> `sudo service containerd restart`
+>
+> `systemctl status containerd`
+>
+> `ctr version`
