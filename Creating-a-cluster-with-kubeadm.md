@@ -22,6 +22,9 @@ add the above content in kubeadm-config.yaml file and save the file.
 
 > `sudo kubeadm init --config kubeadm-config.yaml`
 
+if you are facing any error try this command and try again 
+
+> `echo 1 > /proc/sys/net/ipv4/ip_forward`
 
 Once Kubernetes control-plane has initialized successfully use the bellow command 
 
