@@ -54,7 +54,7 @@ By default, your cluster will not schedule Pods on the control-plane node for se
 
 To enable the cluster network, run:
 
-> `sudo kubectl --kubeconfig=/etc/kubernetes/admin.conf create -f https://docs.projectcalico.org/v3.20/manifests/calico.yaml`
+> `sudo kubectl --kubeconfig=/etc/kubernetes/admin.conf create -f https://docs.projectcalico.org/v3.29.3/manifests/calico.yaml`
 
 
 Now verify the node status, run: 
