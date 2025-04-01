@@ -17,3 +17,26 @@ To install docker on ubuntu run the below two commands
 Verify the Docker version
 
 > `docker -v`
+
+
+## `Install Containerd on Ubuntu`
+
+> `sudo apt-get install -y containerd`
+>
+> `sudo mkdir /etc/containerd`
+>
+> `containerd config default | sudo tee /etc/containerd/config.toml`
+
+
+> `vim /etc/containerd/config.toml`
+
+
+[plugins.”io.containerd.grpc.v1.cri”.containerd.runtime.runc.options]
+….
+SystemdCgroup = true
+…
+
+![image](https://github.com/user-attachments/assets/3fa7a901-737c-4cc5-bdba-769a91f79586)
+
+Replace *SystemdCgroup* as true
+
