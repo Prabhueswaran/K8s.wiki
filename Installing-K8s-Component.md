@@ -7,11 +7,11 @@ Ref: [Ref Link](https://kubernetes.io/docs/setup/production-environment/tools/ku
 
 > `sudo apt-get update`
 >
-> `sudo apt-get install -y apt-transport-https ca-certificates curl`
+> `sudo apt-get install -y apt-transport-https ca-certificates curl gpg`
 
 - Download the Google Cloud public signing key:
 
-> `sudo curl -fsSLo /usr/share/keyrings/kubernetes-archive-keyring.gpg https://packages.cloud.google.com/apt/doc/apt-key.gpg`
+> `curl -fsSL https://pkgs.k8s.io/core:/stable:/v1.32/deb/Release.key | sudo gpg --dearmor -o /etc/apt/keyrings/kubernetes-apt-keyring.gpg`
 
 - Add the Kubernetes apt repository:
 
